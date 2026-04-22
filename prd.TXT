@@ -1,0 +1,264 @@
+📄 Product Requirements Document (PRD)
+🏷 Product Name (Working)
+
+ScrollSense (you can rename later)
+
+🎯 Problem Statement
+
+Users spend a significant amount of time scrolling short-form videos (Instagram Reels, YouTube Shorts) without realizing:
+
+How many reels they watched
+
+How much time each reel consumed
+
+How fast they fall into doom-scrolling loops
+
+Existing digital wellbeing tools only show total app time, not behavior-level insights.
+
+💡 Solution Overview
+
+ScrollSense is a behavior-tracking mobile app that:
+
+Counts reels/shorts scrolled
+
+Measures time spent per reel
+
+Provides daily/weekly analytics
+
+Uses gamification (scores, streaks, leaderboards) to encourage mindful usage
+
+🧑 Target Users
+Primary
+
+College students
+
+Young professionals (18–30)
+
+Heavy Instagram / YouTube Shorts users
+
+Secondary
+
+Productivity-focused users
+
+Digital wellbeing enthusiasts
+
+🛠 Tech Stack
+Frontend (Mobile App)
+
+React Native
+
+Expo Go
+
+Expo Router
+
+AsyncStorage (local caching)
+
+Expo Sensors & AppState
+
+Backend
+
+Node.js
+
+Express.js
+
+REST APIs
+
+Database
+
+MongoDB
+
+Mongoose ODM
+
+Platform Support
+
+Android (MVP)
+
+iOS → Future (restricted permissions)
+
+🔐 Permissions Required (Android)
+
+Accessibility Service (core feature)
+
+Usage Access Stats
+
+Foreground Service (optional for reliability)
+
+⚠️ App will NOT read content, messages, or personal data — only app usage behavior.
+
+📦 Core Features (MVP)
+1️⃣ Reel & Shorts Detection
+
+Detect when Instagram or YouTube is in foreground
+
+Track reel/short transitions via scroll detection
+
+Identify reel start & end timestamps
+
+2️⃣ Usage Metrics
+
+For each session:
+
+Number of reels watched
+
+Time spent per reel
+
+Total session duration
+
+Average reel watch time
+
+3️⃣ Dashboard
+
+Daily View
+
+Total reels watched
+
+Total time spent
+
+Avg time per reel
+
+Weekly View
+
+Trend graph
+
+Best & worst days
+
+4️⃣ Scoring System (Basic)
+
+Discipline Score (lower reels = higher score)
+
+Daily streaks (under X reels/day)
+
+Warning indicators for excessive scrolling
+
+5️⃣ Local Storage (MVP)
+
+All data stored locally using AsyncStorage
+
+No login required initially
+
+🌐 Backend Features (Phase 2)
+
+User authentication (Phone / Email)
+
+Cloud data sync
+
+Leaderboards
+
+Friend comparisons
+
+🏆 Gamification & Leaderboards (Phase 3)
+
+Daily / weekly rankings
+
+Friends leaderboard
+
+Campus-wide leaderboard (optional)
+
+Achievements:
+
+“Under 50 reels/day”
+
+“No reels before 10 AM”
+
+“1-week discipline streak”
+
+📊 Analytics & Insights
+
+Peak scrolling hours
+
+Avg reel duration trend
+
+Doom-scroll detection (rapid reel skipping)
+
+Personalized nudges:
+
+“You crossed your daily reel limit”
+
+🚫 Out of Scope (MVP)
+
+Content analysis
+
+Ad tracking
+
+Cross-device sync
+
+iOS support
+
+Public social sharing
+
+🔒 Privacy & Security
+
+No content recording
+
+No screen recording
+
+No audio access
+
+Only metadata:
+
+App name
+
+Timestamp
+
+Duration
+
+Clear privacy policy & onboarding explanation required.
+
+🧪 MVP Development Timeline
+Week 1
+
+Accessibility service setup
+
+App foreground detection
+
+Reel scroll detection logic
+
+Week 2
+
+Metrics calculation
+
+Local data storage
+
+Dashboard UI
+
+Week 3
+
+Scoring logic
+
+Weekly analytics
+
+Polishing & testing
+
+🎯 Success Metrics
+
+Avg daily active users
+
+Reels reduced per user
+
+Streak completion rate
+
+7-day retention
+
+🚀 Future Enhancements
+
+AI-based behavior insights
+
+Smart limits with auto-lock
+
+Browser shorts tracking
+
+Wear OS notifications
+
+Research-backed reports
+
+🧠 Why This Project Matters
+
+Real-world behavior analytics
+
+Mobile OS-level engineering
+
+Privacy-first design
+
+Strong product thinking
+
+Internship & startup ready
